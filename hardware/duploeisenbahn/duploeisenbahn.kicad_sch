@@ -1,0 +1,3396 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "70e99099-8498-4354-a15b-dfeb0d3d5018")
+	(paper "A4" portrait)
+	(title_block
+		(title "Duploeisenbahn")
+		(date "2025-09-29")
+	)
+	(lib_symbols
+		(symbol "Connector_Generic:Conn_01x02"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x02"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x02_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "MCU_Padauk:PMS150C-D08"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "IC"
+				(at -12.7 13.97 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "PMS150C-D08"
+				(at 2.54 -13.97 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "Package_SO:SOP-8_3.76x4.96mm_P1.27mm"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.padauk.com.cn/upload/doc/PMS15A,PMS150C%20datasheet_EN_V111_20240912.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Padauk 8-bit PMS150C"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "8bit Microcontroller 3cent"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "*SOIC*5.3x5.3mm*P1.27mm*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "PMS150C-D08_0_1"
+				(rectangle
+					(start -13.97 12.7)
+					(end 12.7 -12.7)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "PMS150C-D08_1_1"
+				(pin power_in line
+					(at 0 15.24 270)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -15.24 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 6.35 180)
+					(length 2.54)
+					(name "PA0/INT0/C0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 3.81 180)
+					(length 2.54)
+					(name "PA3/CIN-/TM2PWM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 1.27 180)
+					(length 2.54)
+					(name "PA4/CIN+/CIN-/TM2PWM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -1.27 180)
+					(length 2.54)
+					(name "PA5/PRSTB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -3.81 180)
+					(length 2.54)
+					(name "PA6/CIN-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -6.35 180)
+					(length 2.54)
+					(name "PA7/CIN-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Switch:SW_Push"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "SW"
+				(at 1.27 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SW_Push"
+				(at 0 -1.524 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Push button switch, generic, two pins"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SW_Push_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Transistor_FET:2N7002"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "2N7002"
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 5.08 -1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
+				(at 5.08 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "N-Channel Switching MOSFET"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "2N7002_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.921 0.381) (xy 3.683 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "2N7002_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power_ehajo:GND"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -4.318 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power_ehajo:VCC"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "VCC"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"VCC\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "VCC_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VCC_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 114.3 172.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "030e0a77-c889-4e9f-bbd1-46d490b2a7b4")
+	)
+	(junction
+		(at 96.52 161.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0330a8c9-faf9-439d-89b2-f0c73ade395a")
+	)
+	(junction
+		(at 114.3 168.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1a0c0125-aba3-4654-9408-aaa19fdd7026")
+	)
+	(junction
+		(at 114.3 161.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "272d9cc3-b5ed-4e37-aeb1-faf02c02b2a1")
+	)
+	(junction
+		(at 133.35 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4841d34b-be70-488f-8aab-649bc7512bb8")
+	)
+	(junction
+		(at 148.59 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "66c333ad-399f-4d36-bb70-3069619c73ef")
+	)
+	(junction
+		(at 96.52 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "849296d4-4f72-4f3c-b42d-96a7023aafe0")
+	)
+	(junction
+		(at 105.41 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "be61d3cd-7871-4db5-88bb-c9a3f765a897")
+	)
+	(junction
+		(at 114.3 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c8e6f11e-be83-4330-bc51-467a779838e2")
+	)
+	(junction
+		(at 120.65 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ebb4548a-3c58-4060-84ba-07c8e3c419d9")
+	)
+	(wire
+		(pts
+			(xy 105.41 147.32) (xy 109.22 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0fa463bf-b7ad-4ca9-8617-497f4622d7dd")
+	)
+	(wire
+		(pts
+			(xy 148.59 146.05) (xy 148.59 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16046d5c-1adb-42e2-ba58-0ee2df925612")
+	)
+	(wire
+		(pts
+			(xy 116.84 147.32) (xy 120.65 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a4a2841-eb3f-4b00-9415-502c8761197d")
+	)
+	(wire
+		(pts
+			(xy 125.73 91.44) (xy 125.73 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24d23f88-c2de-4c89-8972-72359ed78bc3")
+	)
+	(wire
+		(pts
+			(xy 100.33 172.72) (xy 93.98 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "329aadc3-e8f1-48c0-ae0a-c88e021b046a")
+	)
+	(wire
+		(pts
+			(xy 133.35 147.32) (xy 133.35 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34b4ce22-d9c6-464c-a394-836f11452138")
+	)
+	(wire
+		(pts
+			(xy 96.52 161.29) (xy 96.52 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b0e0c82-94a5-42a9-9aa4-f2d713685fa0")
+	)
+	(wire
+		(pts
+			(xy 114.3 172.72) (xy 114.3 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c4ba003-cad7-4c0d-9db4-8fa8eecff1cc")
+	)
+	(wire
+		(pts
+			(xy 91.44 153.67) (xy 133.35 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d4dbf2f-0248-4ece-a073-7bf9ffd48d2f")
+	)
+	(wire
+		(pts
+			(xy 133.35 147.32) (xy 137.16 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f776eac-175d-44d0-b319-08dc48169abe")
+	)
+	(wire
+		(pts
+			(xy 110.49 165.1) (xy 114.3 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "445cef55-29d7-4a77-b30b-a3d3fa1b8187")
+	)
+	(wire
+		(pts
+			(xy 96.52 168.91) (xy 96.52 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4db70520-be83-42f0-b952-d32cad67e870")
+	)
+	(wire
+		(pts
+			(xy 110.49 168.91) (xy 114.3 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4df0ae18-13b3-4e4f-9785-9e160ca6eb96")
+	)
+	(wire
+		(pts
+			(xy 100.33 161.29) (xy 96.52 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "550329f9-c736-43f4-acad-11f93ffa06e4")
+	)
+	(wire
+		(pts
+			(xy 149.86 129.54) (xy 148.59 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55fecc77-7294-4fc1-bb9c-2e748f9c0fb4")
+	)
+	(wire
+		(pts
+			(xy 133.35 153.67) (xy 133.35 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5791c620-09ae-4bdd-bd40-52059ee8d993")
+	)
+	(wire
+		(pts
+			(xy 76.2 172.72) (xy 76.2 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "585576f8-6420-4bd1-a2b6-fda0e0ff9603")
+	)
+	(wire
+		(pts
+			(xy 133.35 140.97) (xy 140.97 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ad2fdaa-5869-4952-a904-18d2f59f8121")
+	)
+	(wire
+		(pts
+			(xy 148.59 135.89) (xy 148.59 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6dd4cd23-c026-43aa-8b10-5d6043b94035")
+	)
+	(wire
+		(pts
+			(xy 114.3 158.75) (xy 114.3 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fd79c52-965c-4e62-b9af-3f8c546b02fc")
+	)
+	(wire
+		(pts
+			(xy 105.41 147.32) (xy 105.41 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "869bca21-1c7f-40ff-93d2-715cdafa3118")
+	)
+	(wire
+		(pts
+			(xy 114.3 165.1) (xy 114.3 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "882c08d3-ac30-4964-bb60-9cdab5ca2c72")
+	)
+	(wire
+		(pts
+			(xy 120.65 135.89) (xy 120.65 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8af34d16-e239-47a9-8268-bed4eb1aa84d")
+	)
+	(wire
+		(pts
+			(xy 125.73 88.9) (xy 125.73 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f6ca625-f37a-4aee-abed-4eb680999fa5")
+	)
+	(wire
+		(pts
+			(xy 93.98 172.72) (xy 93.98 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93a37244-cd48-474b-87b2-495302201d3e")
+	)
+	(wire
+		(pts
+			(xy 93.98 163.83) (xy 91.44 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fd4a233-0a85-4d8b-89c8-475b703799e2")
+	)
+	(wire
+		(pts
+			(xy 148.59 147.32) (xy 148.59 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6640bf9-30d1-4b6a-bbf0-7ab59e2ccf4d")
+	)
+	(wire
+		(pts
+			(xy 105.41 140.97) (xy 105.41 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1a4366a-3f3f-4ddf-aa38-4ac936e00435")
+	)
+	(wire
+		(pts
+			(xy 148.59 129.54) (xy 148.59 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7904ca7-8d33-41c7-aadb-d5b4cab2065a")
+	)
+	(wire
+		(pts
+			(xy 114.3 161.29) (xy 114.3 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba507041-408a-44b9-8080-31d1fe35bdc7")
+	)
+	(wire
+		(pts
+			(xy 109.22 88.9) (xy 125.73 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbaf29a2-eb36-4d54-9a2f-0a52af5bd716")
+	)
+	(wire
+		(pts
+			(xy 105.41 151.13) (xy 91.44 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc11323a-149e-4fdf-b861-985f82fc64ab")
+	)
+	(wire
+		(pts
+			(xy 100.33 165.1) (xy 96.52 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf1cdbcf-63ed-4972-beaf-0b49406b1378")
+	)
+	(wire
+		(pts
+			(xy 114.3 168.91) (xy 114.3 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c71f033d-38f3-4e24-bd27-3ee140e0a33a")
+	)
+	(wire
+		(pts
+			(xy 121.92 129.54) (xy 120.65 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cba6c702-38cf-40dc-841a-e8e474b6054a")
+	)
+	(wire
+		(pts
+			(xy 120.65 132.08) (xy 121.92 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ccfcbc19-2d19-47a6-a3fb-8722aab20d12")
+	)
+	(wire
+		(pts
+			(xy 120.65 147.32) (xy 120.65 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf23ef57-dc65-498a-92f6-efc5b9cbebf8")
+	)
+	(wire
+		(pts
+			(xy 96.52 168.91) (xy 100.33 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf3b2e0a-cb6d-40fd-85c6-6f77fce2da18")
+	)
+	(wire
+		(pts
+			(xy 76.2 139.7) (xy 76.2 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4a6eeea-c66f-43ed-bbf0-eaa122626758")
+	)
+	(wire
+		(pts
+			(xy 144.78 147.32) (xy 148.59 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9a18546-58c7-4c70-ad85-d02e0c4e22fd")
+	)
+	(wire
+		(pts
+			(xy 148.59 132.08) (xy 149.86 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dcbd2cda-b4b5-41a4-a61b-f26e4816377a")
+	)
+	(wire
+		(pts
+			(xy 91.44 161.29) (xy 96.52 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ddfebe37-3b99-4df2-9dca-4a8c5808c7d4")
+	)
+	(wire
+		(pts
+			(xy 109.22 91.44) (xy 125.73 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0a0b80d-feb3-4813-bd6a-584585695831")
+	)
+	(wire
+		(pts
+			(xy 91.44 156.21) (xy 116.84 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e51cfddd-367f-400f-8d63-49373c674898")
+	)
+	(wire
+		(pts
+			(xy 120.65 129.54) (xy 120.65 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9ae0420-6bcd-49f7-962b-03307a3cce1d")
+	)
+	(wire
+		(pts
+			(xy 120.65 146.05) (xy 120.65 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea437012-202a-4794-87c8-c181b446eb1e")
+	)
+	(wire
+		(pts
+			(xy 105.41 140.97) (xy 113.03 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed8ca17d-0cbc-45c0-ba57-788879185869")
+	)
+	(wire
+		(pts
+			(xy 116.84 158.75) (xy 114.3 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efc0b73c-ed96-490c-9945-48e6b9a30b25")
+	)
+	(wire
+		(pts
+			(xy 110.49 172.72) (xy 114.3 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9f55b7e-0099-47e6-930d-42dc758f56e1")
+	)
+	(wire
+		(pts
+			(xy 110.49 161.29) (xy 114.3 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe292509-76bd-40ca-8a43-cf0da152c517")
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 154.94 129.54 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0d05c52d-271f-49f6-ab57-88e440d09210")
+		(property "Reference" "SPKR1"
+			(at 157.48 129.5399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 157.48 132.0799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 154.94 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 154.94 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 154.94 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "26b946b8-30f3-4822-95d8-ea7da8359fca")
+		)
+		(pin "1"
+			(uuid "1217148e-5260-49cd-b98c-eaf261bb682c")
+		)
+		(instances
+			(project "duploeisenbahn"
+				(path "/70e99099-8498-4354-a15b-dfeb0d3d5018"
+					(reference "SPKR1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 127 129.54 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1788677d-3f9b-4cfd-9107-78baa5994ee2")
+		(property "Reference" "MOTOR1"
+			(at 129.54 129.5399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 129.54 132.0799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 127 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 127 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 127 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "f03deaa7-89a2-4342-9519-7a373301dbcf")
+		)
+		(pin "1"
+			(uuid "1b9d15e4-d909-4a97-8685-a26822b42bf8")
+		)
+		(instances
+			(project "duploeisenbahn"
+				(path "/70e99099-8498-4354-a15b-dfeb0d3d5018"
+					(reference "MOTOR1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power_ehajo:VCC")
+		(at 76.2 139.7 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "24d45677-036b-4728-b59b-54428cda8842")
+		(property "Reference" "#PWR02"
+			(at 76.2 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "4V5"
+			(at 76.2 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 76.2 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e96b4ea6-e228-4e2a-8007-f2a382d03e2c")
+		)
+		(instances
+			(project ""
+				(path "/70e99099-8498-4354-a15b-dfeb0d3d5018"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 105.41 161.29 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2a5bae1e-de59-4856-8f99-5f13bd4da2db")
+		(property "Reference" "ON1"
+			(at 107.696 159.004 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 105.41 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "ehajo-footprints:carbon-switch-1"
+			(at 105.41 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 105.41 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 105.41 161.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "ee986215-36cb-42f2-8ef3-811579ae5535")
+		)
+		(pin "1"
+			(uuid "530fc92e-ef0e-4256-8bb1-200aa8e13eb7")
+		)
+		(instances
+			(project ""
+				(path "/70e99099-8498-4354-a15b-dfeb0d3d5018"
+					(reference "ON1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:2N7002")
+		(at 146.05 140.97 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4d016fdc-297a-4639-9926-4346bd2e2917")
+		(property "Reference" "Q2"
+			(at 152.4 139.6999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Si2302"
+			(at 152.4 142.2399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 151.13 142.875 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
+			(at 151.13 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
+			(at 146.05 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "aab90da1-8f71-4d20-a73f-9e389fe3426a")
+		)
+		(pin "1"
+			(uuid "200ff4da-1e07-452b-b282-3328f2b70a4d")
+		)
+		(pin "3"
+			(uuid "367cadad-030d-4444-bcd6-ecbfac2708ff")
+		)
+		(instances
+			(project "duploeisenbahn"
+				(path "/70e99099-8498-4354-a15b-dfeb0d3d5018"
+					(reference "Q2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "MCU_Padauk:PMS150C-D08")
+		(at 76.2 157.48 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "55439f37-2bc0-48c5-804f-e479ecd78000")
+		(property "Reference" "IC1"
+			(at 60.96 156.2099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "PMS150C-D08"
+			(at 60.96 158.7499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Package_SO:SOP-8_3.76x4.96mm_P1.27mm"
+			(at 76.2 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.padauk.com.cn/upload/doc/PMS15A,PMS150C%20datasheet_EN_V111_20240912.pdf"
+			(at 76.2 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Padauk 8-bit PMS150C"
+			(at 76.2 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "48ce9629-c6bb-40cf-be51-63341aae5f4c")
+		)
+		(pin "3"
+			(uuid "2ddb36be-9b19-4503-ab59-b32a6dc677df")
+		)
+		(pin "6"
+			(uuid "c8d0c777-2cf1-411f-a628-e9461841b633")
+		)
+		(pin "2"
+			(uuid "064c6874-77ed-49d6-88ea-eb64c736e1d3")
+		)
+		(pin "8"
+			(uuid "07c5d4e5-23ec-482c-9bd4-9c670cc29d60")
+		)
+		(pin "1"
+			(uuid "b3dc6a96-2943-456c-97ca-e0836f6fc2f9")
+		)
+		(pin "7"
+			(uuid "6e18ea48-6eb0-4959-9dc8-d24577bd8a83")
+		)
+		(pin "5"
+			(uuid "335b75d6-2449-43a6-a1d3-3f5a4a67bbef")
+		)
+		(instances
+			(project ""
+				(path "/70e99099-8498-4354-a15b-dfeb0d3d5018"
+					(reference "IC1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 105.41 165.1 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7cf75cad-a44a-47e1-9f97-fe8fa1afa68c")
+		(property "Reference" "ON2"
+			(at 107.696 162.814 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 105.41 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "ehajo-footprints:carbon-switch-1"
+			(at 105.41 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 105.41 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 105.41 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "18463223-4f26-4958-9d0b-15b57364cb43")
+		)
+		(pin "1"
+			(uuid "b805cadc-1c50-4d2a-a7b0-e6fa50dd2d94")
+		)
+		(instances
+			(project "duploeisenbahn"
+				(path "/70e99099-8498-4354-a15b-dfeb0d3d5018"
+					(reference "ON2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 104.14 88.9 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7d0933f3-4dce-4c3a-8c82-291d16189451")
+		(property "Reference" "SUPPLY1"
+			(at 101.6 88.8999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 101.6 91.4399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 104.14 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 104.14 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 104.14 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "50e88c62-ab08-410b-b2e7-14a5312d1d0e")
+		)
+		(pin "1"
+			(uuid "ea58e227-49b5-4ec1-9882-4e886d978bb2")
+		)
+		(instances
+			(project "duploeisenbahn"
+				(path "/70e99099-8498-4354-a15b-dfeb0d3d5018"
+					(reference "SUPPLY1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power_ehajo:GND")
+		(at 76.2 175.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7f55c59e-67eb-4477-8699-199d48647057")
+		(property "Reference" "#PWR01"
+			(at 76.2 179.578 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 76.2 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 76.2 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "bd029840-9641-41fa-940d-0e7608d765c7")
+		)
+		(instances
+			(project ""
+				(path "/70e99099-8498-4354-a15b-dfeb0d3d5018"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 105.41 172.72 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "84b12a77-644d-4f22-8088-6def4335c3b7")
+		(property "Reference" "TANK1"
+			(at 108.966 170.434 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 105.41 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "ehajo-footprints:carbon-switch-1"
+			(at 105.41 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 105.41 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 105.41 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "6e6abce7-38fc-4578-9bff-408104f51abc")
+		)
+		(pin "1"
+			(uuid "4b671c28-e562-47c0-8e87-0884285e0d7d")
+		)
+		(instances
+			(project "duploeisenbahn"
+				(path "/70e99099-8498-4354-a15b-dfeb0d3d5018"
+					(reference "TANK1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 140.97 147.32 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8740cb78-f697-417b-b90a-52121341f2f2")
+		(property "Reference" "R2"
+			(at 140.97 145.288 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 140.97 147.32 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 140.97 149.098 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 140.97 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 140.97 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3ba389fd-0448-4949-bf95-353b10370800")
+		)
+		(pin "1"
+			(uuid "1b7e8655-9a2e-4a96-b6fc-2bc4fd5ea9f2")
+		)
+		(instances
+			(project "duploeisenbahn"
+				(path "/70e99099-8498-4354-a15b-dfeb0d3d5018"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power_ehajo:VCC")
+		(at 125.73 87.63 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "87ad1f7f-87a5-4a1a-b85b-12a8239c3b6e")
+		(property "Reference" "#PWR08"
+			(at 125.73 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "4V5"
+			(at 125.73 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 125.73 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 125.73 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ab9263af-905c-4bcc-a9d8-1abb482f99a4")
+		)
+		(instances
+			(project "duploeisenbahn"
+				(path "/70e99099-8498-4354-a15b-dfeb0d3d5018"
+					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 105.41 168.91 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "958e155b-c98b-44e1-8566-aae30908d498")
+		(property "Reference" "ON3"
+			(at 107.696 166.624 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 105.41 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "ehajo-footprints:carbon-switch-1"
+			(at 105.41 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 105.41 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 105.41 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "bc35ff5b-f67d-4a15-8602-a09cbda67f52")
+		)
+		(pin "1"
+			(uuid "e9ed477b-ed99-45b6-97c1-2ebce6ae7d9c")
+		)
+		(instances
+			(project "duploeisenbahn"
+				(path "/70e99099-8498-4354-a15b-dfeb0d3d5018"
+					(reference "ON3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:2N7002")
+		(at 118.11 140.97 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "99af1bff-20c8-4ec8-8876-8f604e1c7bda")
+		(property "Reference" "Q1"
+			(at 124.46 139.6999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Si2302"
+			(at 124.46 142.2399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 123.19 142.875 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
+			(at 123.19 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
+			(at 118.11 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "8b206386-0bb6-47f4-80db-946e21d8db45")
+		)
+		(pin "1"
+			(uuid "57ffc05b-fd48-4dc3-9757-ab370d9f607a")
+		)
+		(pin "3"
+			(uuid "ae9f95e4-ae36-47cc-ad8e-2209ac5bc941")
+		)
+		(instances
+			(project ""
+				(path "/70e99099-8498-4354-a15b-dfeb0d3d5018"
+					(reference "Q1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power_ehajo:VCC")
+		(at 120.65 127 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9d9a9334-854c-4a39-82d3-0df66a26e966")
+		(property "Reference" "#PWR06"
+			(at 120.65 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "4V5"
+			(at 120.65 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 120.65 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.65 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 120.65 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "46612543-fde1-4a99-96dd-3165c7db735b")
+		)
+		(instances
+			(project "duploeisenbahn"
+				(path "/70e99099-8498-4354-a15b-dfeb0d3d5018"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power_ehajo:VCC")
+		(at 148.59 127 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c7f4dae7-54e3-48bd-af3e-7bb47e7a395b")
+		(property "Reference" "#PWR07"
+			(at 148.59 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "4V5"
+			(at 148.59 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 148.59 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 148.59 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "78b6de71-43b7-43c2-8bd2-d9516ef79aa8")
+		)
+		(instances
+			(project "duploeisenbahn"
+				(path "/70e99099-8498-4354-a15b-dfeb0d3d5018"
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 121.92 156.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cb52d774-400c-4fb9-9cdb-d0f8a758df35")
+		(property "Reference" "REED1"
+			(at 124.46 156.2099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 124.46 158.7499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 121.92 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 121.92 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 121.92 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "d540cdeb-4ece-425a-8b77-1e98f9978085")
+		)
+		(pin "1"
+			(uuid "b3cfd89c-6e9e-4f40-8fb8-59465f0d8c66")
+		)
+		(instances
+			(project ""
+				(path "/70e99099-8498-4354-a15b-dfeb0d3d5018"
+					(reference "REED1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power_ehajo:GND")
+		(at 120.65 148.59 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d1121bd8-8603-46f3-9713-bebe983f8796")
+		(property "Reference" "#PWR04"
+			(at 120.65 152.908 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 120.65 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 120.65 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.65 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 120.65 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ad62a421-e574-4ca3-ad97-4f9fdc93e543")
+		)
+		(instances
+			(project "duploeisenbahn"
+				(path "/70e99099-8498-4354-a15b-dfeb0d3d5018"
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power_ehajo:GND")
+		(at 114.3 175.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d300ceae-0058-4aef-a407-b4f1c064c984")
+		(property "Reference" "#PWR03"
+			(at 114.3 179.578 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 114.3 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 114.3 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 114.3 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "bcac72b7-9fcc-464b-83d5-e27733239068")
+		)
+		(instances
+			(project "duploeisenbahn"
+				(path "/70e99099-8498-4354-a15b-dfeb0d3d5018"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 113.03 147.32 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f6bd3390-fcf8-4b60-a75c-b9bdeb666dc8")
+		(property "Reference" "R1"
+			(at 113.03 145.288 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 113.03 147.32 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 113.03 149.098 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 113.03 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 113.03 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "2a1215ef-d5aa-45de-9298-0e4d427817bc")
+		)
+		(pin "1"
+			(uuid "640186ee-7ca6-4de7-bda4-4f4d572082ee")
+		)
+		(instances
+			(project ""
+				(path "/70e99099-8498-4354-a15b-dfeb0d3d5018"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power_ehajo:GND")
+		(at 148.59 148.59 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fe16db55-0b85-4f30-80cd-9aa32ba7e9a4")
+		(property "Reference" "#PWR05"
+			(at 148.59 152.908 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 148.59 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 148.59 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 148.59 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a7f6c29a-b1b2-4d2b-b52a-0d2940bc62ca")
+		)
+		(instances
+			(project "duploeisenbahn"
+				(path "/70e99099-8498-4354-a15b-dfeb0d3d5018"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power_ehajo:GND")
+		(at 125.73 92.71 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fe481056-1298-4928-aeaf-bdf925e43967")
+		(property "Reference" "#PWR09"
+			(at 125.73 97.028 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 125.73 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 125.73 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 125.73 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5568ff67-0f00-46ac-82ac-45f63bd29ace")
+		)
+		(instances
+			(project "duploeisenbahn"
+				(path "/70e99099-8498-4354-a15b-dfeb0d3d5018"
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+	(embedded_files
+		(file
+			(name "seitenlayout_ehajo.kicad_wks")
+			(type worksheet)
+			(data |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|
+			)
+			(checksum "95192964F4974569CE31429C36BF137C")
+		)
+	)
+)
