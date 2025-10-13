@@ -37,9 +37,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 3.1,
-          "height": 3.1,
-          "width": 3.1
+          "drill": 0.0,
+          "height": 0.5,
+          "width": 0.5
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -51,8 +51,47 @@
           "min_clearance": 0.5
         }
       },
-      "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
+      "drc_exclusions": [
+        [
+          "solder_mask_bridge|114950000|120400000|f913e0b2-2990-4e49-9e7a-9dc0e908a3fb|b3928851-bf07-49cc-859f-e11e2ce1223b",
+          "bast scho"
+        ],
+        [
+          "solder_mask_bridge|115139803|118520173|f913e0b2-2990-4e49-9e7a-9dc0e908a3fb|b3928851-bf07-49cc-859f-e11e2ce1223b",
+          "bast scho"
+        ],
+        [
+          "solder_mask_bridge|133050000|128100000|cd39f3c1-ec04-409d-9e75-8ca659ae017c|cb1d4fb0-1df0-4bce-a659-2bad27c26de5",
+          "bast scho"
+        ],
+        [
+          "solder_mask_bridge|133502933|129624198|cd39f3c1-ec04-409d-9e75-8ca659ae017c|cb1d4fb0-1df0-4bce-a659-2bad27c26de5",
+          "bast scho"
+        ],
+        [
+          "solder_mask_bridge|133791780|111259491|32beb021-7133-4a0c-b4bf-89d3c1e99583|bf98b51e-305e-4986-9196-e81432934446",
+          "bast scho"
+        ],
+        [
+          "solder_mask_bridge|135200000|110850000|32beb021-7133-4a0c-b4bf-89d3c1e99583|bf98b51e-305e-4986-9196-e81432934446",
+          "bast scho"
+        ],
+        [
+          "solder_mask_bridge|149897067|118875796|eabdbb69-09f4-4aa4-9e4f-f144de992a9f|7b63e939-1cfb-4002-a7e4-d5ce88a37dd5",
+          "bast scho"
+        ],
+        [
+          "solder_mask_bridge|150350000|120400000|eabdbb69-09f4-4aa4-9e4f-f144de992a9f|7b63e939-1cfb-4002-a7e4-d5ce88a37dd5",
+          "bast scho"
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -133,7 +172,7 @@
         "min_track_width": 0.0,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.5,
-        "solder_mask_to_copper_clearance": 0.0,
+        "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
@@ -180,7 +219,15 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0,
+        0.1524,
+        0.2032,
+        0.254,
+        0.3048,
+        0.4064,
+        0.635
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -207,7 +254,12 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {

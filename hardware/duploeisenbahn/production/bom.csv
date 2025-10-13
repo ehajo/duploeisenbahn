@@ -1,0 +1,7 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+C1,0805,1,100n,
+IC1,SOP-8_3.76x4.96mm_P1.27mm,1,PMS150C-D08,
+"MOTOR1, REED1, SPKR1, SUPPLY1",PinHeader_1x02_P2.54mm_Vertical,4,Conn_01x02,
+"ON1, ON2, ON3, TANK1",carbon-switch-1,4,SW_Push,
+"Q1, Q2",SOT-23,2,Si2302,
+"R1, R2",0805,2,10k,
